@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Amrutha KK — Cyber Security Portfolio</title>
+  <desc id="desc">A clean portfolio banner with a red security-inspired accent.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbfbf8"/><stop offset="1" stop-color="#eeefeb"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ff695a"/><stop offset="1" stop-color="#dd2d24"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#151515" stroke-opacity=".055" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#paper)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <circle cx="1040" cy="160" r="195" fill="url(#accent)"/>
+  <circle cx="1040" cy="160" r="152" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+  <circle cx="1040" cy="160" r="118" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>
+  <path d="M1040 73 1107 99v49c0 51-29 81-67 100-38-19-67-49-67-100V99l67-26Z" fill="#171918" fill-opacity=".13" stroke="#fff" stroke-width="2" stroke-opacity=".9"/>
+  <path d="M1018 152v-9a22 22 0 0 1 44 0v9m-50 0h56v43h-56z" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1040" cy="172" r="4" fill="#fff"/><path d="M1040 176v8" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="70" y="58" width="9" height="9" rx="4.5" fill="#ed3c2f"/>
+  <text x="98" y="67" fill="#ed3c2f" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">CYBERSECURITY PORTFOLIO</text>
+  <text x="70" y="160" fill="#141414" font-family="Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-2">AMRUTHA KK</text>
+  <text x="74" y="205" fill="#30312f" font-family="Arial,sans-serif" font-size="23" font-weight="500">Cyber Security Professional</text>
+  <text x="74" y="239" fill="#30312f" font-family="Arial,sans-serif" font-size="23" font-weight="500">Jr. Penetration Tester</text>
+  <path d="M74 270h88" stroke="#ed3c2f" stroke-width="4" stroke-linecap="round"/>
+  <text x="178" y="275" fill="#686a67" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">SECURITY · ANALYSIS · LEARNING</text>
+</svg>
